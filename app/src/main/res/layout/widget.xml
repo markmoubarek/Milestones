@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:id="@+id/label" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/soft" android:textSize="15sp" android:maxLines="1" android:ellipsize="end" />
+
+    <TextView android:id="@+id/days" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@android:color/white" android:textSize="34sp" android:textStyle="bold" android:maxLines="1" />
+
+    <TextView android:id="@+id/meta" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/soft" android:textSize="13sp" android:maxLines="1" android:ellipsize="end" />
+
+    <ProgressBar android:id="@+id/bar" style="@android:style/Widget.ProgressBar.Horizontal"
+        android:layout_width="match_parent" android:layout_height="10dp" android:layout_marginTop="10dp"
+        android:max="1000" android:progressDrawable="@drawable/bar" />
+
+    <TextView android:id="@+id/daycount" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:textColor="@color/soft" android:textSize="12sp" />
+
+    <TextView android:id="@+id/row1" style="@style/Row" android:layout_marginTop="8dp" />
+    <TextView android:id="@+id/row2" style="@style/Row" />
+    <TextView android:id="@+id/row3" style="@style/Row" />
+</LinearLayout>
